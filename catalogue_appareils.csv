@@ -1,0 +1,9 @@
+appareil,puissance_W,veille_W
+frigo,150.0,0.0
+clim,900.0,0.0
+chauffe_eau,1500.0,0.0
+lumieres,120.0,0.0
+tv,100.0,8.0
+ordinateur,60.0,5.0
+lave_linge,500.0,0.0
+box,25.0,0.0

@@ -1,0 +1,16 @@
+variable,description,unite
+jour,Numero du jour (0 a 29),jour
+heure,Heure de la journee (0 a 23),h
+jour_semaine,Jour de la semaine,
+temp,Temperature exterieure en degres Celsius,°C
+present,Presence d'un occupant,booleen
+oubli,Appareil pouvant rester allume par oubli,booleen
+frigo,Energie horaire du refrigerateur,kWh
+clim,Energie horaire du climatiseur,kWh
+chauffe_eau,Energie horaire du chauffe-eau,kWh
+lumieres,Energie horaire de l'eclairage,kWh
+tv,Energie horaire de la television,kWh
+ordinateur,Energie horaire de l'ordinateur,kWh
+lave_linge,Energie horaire du lave-linge,kWh
+box,Energie horaire de la box,kWh
+total,Somme des energies horaires de tous les appareils,kWh
